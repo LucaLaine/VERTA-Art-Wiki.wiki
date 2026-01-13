@@ -17,12 +17,12 @@ Mesh names within FBX files should follow the conventions below:
 
 **Use PascalCase for all names.**
 
-- **Non-character asset:** `DescriptiveNameForPart@AssetName` e.g. `Wheel@Car-Variant`
-- **Character asset:** `DescriptiveNameForPart@CharacterName` e.g. `LegBandages@RangedGrunt`
-- **Material name:** `MAT_DescriptiveName` e.g. `MAT_Car@Variant` or `MAT_RangedGrunt`
+- **Non-character asset:** `DescriptiveNameForPart_IfVariantPutNameHere` e.g. `Wheel_FrontLeft` or `Wheel_FrontRight`
+- **Character asset:** `DescriptiveNameForPart_CharacterName` e.g. `LegBandages_RangedGrunt`
+- **Material name:** `MAT_DescriptiveName` e.g. `MAT_Car_IfVariantPutNameHere` or `MAT_RangedGrunt_LegBandages`
 - **Armature name:** `ARM_CharacterName` e.g. `ARM_RangedGrunt`
 
-> Note: DescriptiveName should match the main asset name.
+> Note: DescriptiveName should match the main asset name. E.g., if the asset is a car, use "Car" in the mesh and material names.
 
 ---
 
