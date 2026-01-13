@@ -59,7 +59,7 @@ for them to be usable in the game engine.
 but should be discussed with the art lead first._
 
 - **Topology:**
-  N-gons and tris are allowed only if they do not deform or cause lighting artifacts. (e.g., flat surfaces).
+  N-gons and tris are allowed only if they do not deform or cause lighting artifacts. (e.g. flat surfaces).
 - **Level of Detail (LOD):**
   Assets will have LODs generated automatically in-engine.
 - **Modularity:**
